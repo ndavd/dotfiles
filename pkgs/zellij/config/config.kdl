@@ -74,3 +74,6 @@ pane_frames false
 default_mode "locked"
 copy_command "@copy-command@"
 copy_on_select true
+show_startup_tips false
+show_setup_screen false
+on_quit "quit"
